@@ -1,5 +1,5 @@
 PODS:
-  - app_links (0.0.2):
+  - app_links (7.0.0):
     - Flutter
   - Argon2Swift (1.0.4)
   - connectivity_plus (0.0.1):
@@ -165,7 +165,7 @@ EXTERNAL SOURCES:
     :path: ".symlinks/plugins/url_launcher_ios/ios"
 
 SPEC CHECKSUMS:
-  app_links: 3da4c36b46cac3bf24eb897f1a6ce80bda109874
+  app_links: a754cbec3c255bd4bbb4d236ecc06f28cd9a7ce8
   Argon2Swift: 295b8bde7ba61434f227f5610b8813c42e866f74
   connectivity_plus: cb623214f4e1f6ef8fe7403d580fdad517d2f7dd
   cryptography_flutter: 4868d92d3e47f91f0bc321e63e6fa0387f365f11

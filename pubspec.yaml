@@ -60,7 +60,7 @@ dependencies:
   blur: ^4.0.0
   http_interceptor: ^2.0.0
   flutter_svg: ^2.0.10+1
-  app_links: ^6.3.2
+  app_links: ^7.0.0
   win32_registry: ^1.1.5
   logger: ^2.5.0
   hive: ^2.2.3
