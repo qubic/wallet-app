@@ -24,7 +24,7 @@ class JoinCommunity extends StatelessWidget {
           LinkListTile(
               title: l10n.joinCommunityLabelDiscord,
               prefixIconPath: AppIcons.discord,
-              url: "https://discord.com/invite/qubic"),
+              url: "https://join.qubic.org/discord"),
           LinkListTile(
               title: l10n.joinCommunityLabelTelegram,
               prefixIconPath: AppIcons.telegram,
